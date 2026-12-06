@@ -1,0 +1,29 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Local vault database & SQLite journal/WAL files
+hisnvault.db
+hisnvault.db-journal
+hisnvault.db-wal
+hisnvault.db-shm
+
+# Encrypted vault backups
+*.hisnvault
+
+# Exported recovery code text files (never commit secrets)
+HisnVault-Recovery-Codes.txt
+*recovery*.txt
+*Recovery*.txt
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
